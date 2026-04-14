@@ -38,6 +38,14 @@ claude/lode.ps1    # PowerShell
 claude/lode.bat    # Windows (delegates to PowerShell)
 ```
 
+## Quick Start with Github Copilot
+
+### Installation
+
+Copy the [lode.agent.md](copilot/lode.agent.md) custom agent to `~/.copilot/agents/`
+
+start copilot with `copilot --agent lode` or select `lode coding` agent from `/agent` menu.
+
 ## Other Coding Agents
 
 YOYO for now, get in touch and let me know how it went.
