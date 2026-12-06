@@ -1,0 +1,2 @@
+# keep byte-exact prompt bundles intact on checkout; the lode-bootstrap skill verifies these against lc-system-prompt.sha256
+skills/lode-bootstrap/references/* -text

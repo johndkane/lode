@@ -46,6 +46,12 @@ Copy the [lode.agent.md](copilot/lode.agent.md) custom agent to `~/.copilot/agen
 
 start copilot with `copilot --agent lode` or select `lode coding` agent from `/agent` menu.
 
+## Quick Start with Agent Skills
+
+Install the lode-bootstrap skill to have any agent adopt Lode Coding in a project automatically: it embeds the system prompt from `prompts/SystemPrompt.txt` (bundled verbatim and SHA-256 verified) into the repository's agent instructions and initializes the `lode/` knowledge structure.
+
+Copy `skills/lode-bootstrap/` to your agent's skills directory (for example `~/.claude/skills/` or `.claude/skills/` inside a project) and ask the agent to bootstrap Lode Coding.
+
 ## Other Coding Agents
 
 YOYO for now, get in touch and let me know how it went.
